@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Futsal Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚽ Futsal Booking</h1>
+</header>
+
+<!-- SEARCH -->
+<div class="search-box">
+    <input type="text" placeholder="Search futsal...">
+</div>
+
+<!-- FUTSAL LIST -->
+<div id="futsalList" class="futsal-container"></div>
+
+<!-- BOOKING MODAL -->
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <h2 id="arenaName"></h2>
+
+        <select id="timeSlot">
+            <option>6-7 AM</option>
+            <option>7-8 AM</option>
+            <option>5-6 PM</option>
+            <option>6-7 PM</option>
+        </select>
+
+        <p>Fee: Rs. 1500</p>
+
+        <button onclick="confirmBooking()">Confirm & Pay</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
